@@ -1,0 +1,45 @@
+{
+  "name": "tent-configurator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive 2D/3D canopy tent configurator with mock Shopify + pricing API, PDF production summary, and iframe embedding.",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"node server/index.js\" \"vite --host 0.0.0.0\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "node server/index.js",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server/index.js --serve-dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit --pretty false"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.6",
+    "@react-three/fiber": "^9.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "fabric": "^6.9.0",
+    "jspdf": "^3.0.3",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.2.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
