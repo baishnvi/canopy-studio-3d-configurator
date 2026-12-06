@@ -384,3 +384,10 @@ The demo host at `/embed-demo` implements this bridge and shows a live event log
 - jsPDF
 - Express
 - lucide-react
+
+  ## Live Demo
+  <img width="1366" height="768" alt="Screenshot (918)" src="https://github.com/user-attachments/assets/1a9c7980-5829-4cf1-b606-efc7dd76b6b9" />
+
+  <img width="1366" height="768" alt="Screenshot (919)" src="https://github.com/user-attachments/assets/0a7ba976-95a3-438a-8246-65f25d354887" />
+
+
