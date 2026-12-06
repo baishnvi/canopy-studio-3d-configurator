@@ -386,8 +386,8 @@ The demo host at `/embed-demo` implements this bridge and shows a live event log
 - lucide-react
 
   ## Live Demo
-  <img width="1366" height="768" alt="Screenshot (918)" src="https://github.com/user-attachments/assets/1a9c7980-5829-4cf1-b606-efc7dd76b6b9" />
+  <img width="1368" height="635" alt="WhatsApp Image 2026-12-06 at 11 03 56 AM" src="https://github.com/user-attachments/assets/3646843f-036e-4434-92cc-650aeecda458" />
 
-  <img width="1366" height="768" alt="Screenshot (919)" src="https://github.com/user-attachments/assets/0a7ba976-95a3-438a-8246-65f25d354887" />
+<img width="1368" height="659" alt="WhatsApp Image 2026-12-06 at 11 03 55 AM" src="https://github.com/user-attachments/assets/c20528e7-b2ff-4368-a7a3-3bdb47cfaec9" />
 
 
